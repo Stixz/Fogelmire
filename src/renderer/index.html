@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fogelmire</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <!-- Title Bar (draggable) -->
+    <div class="title-bar">
+      <span class="title-bar-logo">Fogelmire</span>
+      <div class="window-controls">
+        <button class="window-btn" id="btnMinimize" title="Minimize">−</button>
+        <button class="window-btn" id="btnMaximize" title="Maximize">□</button>
+        <button class="window-btn window-btn-close" id="btnClose" title="Close">×</button>
+      </div>
+    </div>
+
+    <!-- Top Drive Bar -->
+    <header class="drive-bar">
+      <div class="drives-container" id="drivesView">
+        <!-- Drive letters injected here -->
+      </div>
+      <div class="toolbar-actions">
+        <button class="btn-icon" id="btnRefresh" title="Refresh">↻</button>
+      </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <div class="content-wrapper">
+      <!-- Folder Tree (left panel) -->
+      <aside class="tree-panel" id="treePanel">
+        <div class="panel-header">Folders</div>
+        <div class="tree-container" id="treeContainer">
+          <!-- Tree nodes injected here -->
+        </div>
+      </aside>
+
+      <!-- Resizer between tree and list -->
+      <div class="resizer" id="resizerLeft"></div>
+
+      <!-- File List (center panel) -->
+      <section class="file-section" id="fileSection">
+        <div class="section-header">
+          <div class="breadcrumb" id="breadcrumb">Computer</div>
+        </div>
+        <div class="list-container">
+          <table class="file-list" id="fileList">
+            <thead>
+              <tr>
+                <th class="col-name">Name</th>
+                <th class="col-size">Size</th>
+                <th class="col-date">Modified</th>
+              </tr>
+            </thead>
+            <tbody id="fileListBody">
+              <!-- File items injected here -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Resizer between list and right panel -->
+      <div class="resizer" id="resizerRight"></div>
+
+      <!-- Right Panel -->
+      <section class="right-panel" id="rightPanel">
+        <div class="panel-header">Data</div>
+        <div class="panel-content" id="panelContent">
+          <p class="panel-placeholder">Select a file to view details</p>
+        </div>
+        <div class="panel-separator"></div>
+        <div class="panel-preview" id="panelPreview">
+          <p class="preview-placeholder">Select a file to preview</p>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
